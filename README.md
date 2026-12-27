@@ -1,4 +1,4 @@
-<img src="./assets/dashboard.svg" width="100%" alt="Riad Valiyev’s personal dashboard. GitHub statistics and contribution heatmap for the last 365 days, research focus, publications and academic achievements." />
+<img src="./assets/personal-dashboard.svg" width="100%" alt="Riad Valiyev’s personal dashboard. GitHub statistics and contribution heatmap for the last 365 days, research focus, publications and academic achievements." />
 
 ### Featured publication
 

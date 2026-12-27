@@ -123,4 +123,4 @@ def render(count, stars, days, papers):
 
 
 if __name__ == "__main__":
-    (ROOT / "assets/dashboard.svg").write_text(render(*snapshot(), publications()), encoding="utf-8", newline="\n")
+    (ROOT / "assets/personal-dashboard.svg").write_text(render(*snapshot(), publications()), encoding="utf-8", newline="\n")
