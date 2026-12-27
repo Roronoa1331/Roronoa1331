@@ -75,7 +75,7 @@ def render(count, stars, days, papers):
     total = sum(n for _, n, _ in days)
     start, end = days[0][0], days[-1][0]
     svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" role="img" aria-labelledby="title desc">
-<title id="title">Riad · AI Research</title>
+<title id="title">Riad Valiyev · Personal Dashboard</title>
 <desc id="desc">{count} public repositories, {stars} stars. {total} contributions from {start} to {end}. {papers} linked publication(s). Medical AI, anomaly detection and 3D vision.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="0.6"><stop stop-color="#0a1c38"/><stop offset="1" stop-color="#040912"/></linearGradient>
@@ -92,8 +92,8 @@ def render(count, stars, days, papers):
     def label(x, y, value, size=16, color="#aec5e4", weight=400, extra=""):
         svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}" {extra}>{escape(str(value))}</text>')
 
-    label(34, 40, "RIAD   /   AI RESEARCH", 15, "#59beff", 700, 'letter-spacing="3"')
-    label(32, 87, "Machine Learning Lab", 36, "#f5f9ff", 700)
+    label(34, 40, "@Roronoa1331", 15, "#59beff", 700, 'letter-spacing="1"')
+    label(32, 87, "Riad Valiyev", 36, "#f5f9ff", 700)
     for x, name, value, icon in [
         (34, "Public Repositories", count, "M2 5H9L12 8H22V20H2ZM2 11H22"),
         (354, "GitHub Stars", stars, "M12 2L15 9L23 10L17 15L19 22L12 18L5 22L7 15L1 10L9 9Z"),
