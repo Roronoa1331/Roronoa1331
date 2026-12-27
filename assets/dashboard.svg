@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" role="img" aria-labelledby="title desc">
 <title id="title">Riad · AI Research</title>
-<desc id="desc">63 public repositories, 27 stars. 277 contributions from 2025-12-28 to 2026-12-27. 1 linked publication(s). Medical AI, anomaly detection and 3D vision.</desc>
+<desc id="desc">63 public repositories, 27 stars. 278 contributions from 2025-12-28 to 2026-12-27. 1 linked publication(s). Medical AI, anomaly detection and 3D vision.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="0.6"><stop stop-color="#0a1c38"/><stop offset="1" stop-color="#040912"/></linearGradient>
 <linearGradient id="wave"><stop stop-color="#136aff" stop-opacity="0"/><stop offset=".44" stop-color="#157fff"/><stop offset=".72" stop-color="#56d7ff"/><stop offset="1" stop-color="#005aff" stop-opacity=".1"/></linearGradient>
@@ -41,7 +41,7 @@
 <text x="354" y="201" font-size="40" fill="#f4f9ff" font-weight="700" >27</text>
 <path transform="translate(652 133)" d="M1 13H6L10 3L14 21L18 11H23" fill="none" stroke="#349cff" stroke-linejoin="round" stroke-width="2"/>
 <text x="686" y="151" font-size="18" fill="#aec5e4" font-weight="400" >Annual Contributions</text>
-<text x="652" y="201" font-size="40" fill="#f4f9ff" font-weight="700" >277</text>
+<text x="652" y="201" font-size="40" fill="#f4f9ff" font-weight="700" >278</text>
 <text x="34" y="253" font-size="19" fill="#f4f9ff" font-weight="700" >Contribution Heatmap</text>
 <text x="926" y="253" font-size="15" fill="#aec5e4" font-weight="400" text-anchor="end">28 Dec 2025   –   27 Dec 2026</text>
 <text x="34" y="300" font-size="14" fill="#aec5e4" font-weight="400" >Mon</text>
@@ -166,8 +166,8 @@
 <rect x="337" y="336" width="13" height="13" rx="3" fill="#14253e"><title>2026-04-23 · 0</title></rect>
 <rect x="337" y="352" width="13" height="13" rx="3" fill="#14253e"><title>2026-04-24 · 0</title></rect>
 <rect x="337" y="368" width="13" height="13" rx="3" fill="#14253e"><title>2026-04-25 · 0</title></rect>
-<rect x="353" y="272" width="13" height="13" rx="3" fill="#14253e"><title>2026-04-26 · 0</title></rect>
-<rect x="353" y="288" width="13" height="13" rx="3" fill="#1265e3"><title>2026-04-27 · 19</title></rect>
+<rect x="353" y="272" width="13" height="13" rx="3" fill="#114490"><title>2026-04-26 · 1</title></rect>
+<rect x="353" y="288" width="13" height="13" rx="3" fill="#1265e3"><title>2026-04-27 · 18</title></rect>
 <rect x="353" y="304" width="13" height="13" rx="3" fill="#14253e"><title>2026-04-28 · 0</title></rect>
 <rect x="353" y="320" width="13" height="13" rx="3" fill="#14253e"><title>2026-04-29 · 0</title></rect>
 <rect x="353" y="336" width="13" height="13" rx="3" fill="#14253e"><title>2026-04-30 · 0</title></rect>
@@ -330,8 +330,8 @@
 <rect x="721" y="272" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-04 · 0</title></rect>
 <rect x="721" y="288" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-05 · 0</title></rect>
 <rect x="721" y="304" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-06 · 0</title></rect>
-<rect x="721" y="320" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-07 · 0</title></rect>
-<rect x="721" y="336" width="13" height="13" rx="3" fill="#114490"><title>2026-10-08 · 1</title></rect>
+<rect x="721" y="320" width="13" height="13" rx="3" fill="#114490"><title>2026-10-07 · 1</title></rect>
+<rect x="721" y="336" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-08 · 0</title></rect>
 <rect x="721" y="352" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-09 · 0</title></rect>
 <rect x="721" y="368" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-10 · 0</title></rect>
 <rect x="737" y="272" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-11 · 0</title></rect>
@@ -340,8 +340,8 @@
 <rect x="737" y="320" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-14 · 0</title></rect>
 <rect x="737" y="336" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-15 · 0</title></rect>
 <rect x="737" y="352" width="13" height="13" rx="3" fill="#114490"><title>2026-10-16 · 1</title></rect>
-<rect x="737" y="368" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-17 · 0</title></rect>
-<rect x="753" y="272" width="13" height="13" rx="3" fill="#114490"><title>2026-10-18 · 1</title></rect>
+<rect x="737" y="368" width="13" height="13" rx="3" fill="#114490"><title>2026-10-17 · 1</title></rect>
+<rect x="753" y="272" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-18 · 0</title></rect>
 <rect x="753" y="288" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-19 · 0</title></rect>
 <rect x="753" y="304" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-20 · 0</title></rect>
 <rect x="753" y="320" width="13" height="13" rx="3" fill="#14253e"><title>2026-10-21 · 0</title></rect>
@@ -386,8 +386,8 @@
 <rect x="849" y="272" width="13" height="13" rx="3" fill="#14253e"><title>2026-11-29 · 0</title></rect>
 <rect x="849" y="288" width="13" height="13" rx="3" fill="#14253e"><title>2026-11-30 · 0</title></rect>
 <rect x="849" y="304" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-01 · 0</title></rect>
-<rect x="849" y="320" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-02 · 0</title></rect>
-<rect x="849" y="336" width="13" height="13" rx="3" fill="#1265e3"><title>2026-12-03 · 26</title></rect>
+<rect x="849" y="320" width="13" height="13" rx="3" fill="#114490"><title>2026-12-02 · 1</title></rect>
+<rect x="849" y="336" width="13" height="13" rx="3" fill="#1265e3"><title>2026-12-03 · 25</title></rect>
 <rect x="849" y="352" width="13" height="13" rx="3" fill="#249aff"><title>2026-12-04 · 35</title></rect>
 <rect x="849" y="368" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-05 · 0</title></rect>
 <rect x="865" y="272" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-06 · 0</title></rect>
@@ -406,12 +406,12 @@
 <rect x="881" y="368" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-19 · 0</title></rect>
 <rect x="897" y="272" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-20 · 0</title></rect>
 <rect x="897" y="288" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-21 · 0</title></rect>
-<rect x="897" y="304" width="13" height="13" rx="3" fill="#69ddff"><title>2026-12-22 · 64</title></rect>
-<rect x="897" y="320" width="13" height="13" rx="3" fill="#114490"><title>2026-12-23 · 11</title></rect>
-<rect x="897" y="336" width="13" height="13" rx="3" fill="#114490"><title>2026-12-24 · 1</title></rect>
-<rect x="897" y="352" width="13" height="13" rx="3" fill="#114490"><title>2026-12-25 · 10</title></rect>
+<rect x="897" y="304" width="13" height="13" rx="3" fill="#69ddff"><title>2026-12-22 · 65</title></rect>
+<rect x="897" y="320" width="13" height="13" rx="3" fill="#114490"><title>2026-12-23 · 10</title></rect>
+<rect x="897" y="336" width="13" height="13" rx="3" fill="#114490"><title>2026-12-24 · 3</title></rect>
+<rect x="897" y="352" width="13" height="13" rx="3" fill="#114490"><title>2026-12-25 · 8</title></rect>
 <rect x="897" y="368" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-26 · 0</title></rect>
-<rect x="913" y="272" width="13" height="13" rx="3" fill="#114490"><title>2026-12-27 · 10</title></rect>
+<rect x="913" y="272" width="13" height="13" rx="3" fill="#114490"><title>2026-12-27 · 11</title></rect>
 <text x="34" y="432" font-size="17" fill="#60bdff" font-weight="700" >Current Research Focus</text>
 <text x="34" y="464" font-size="18" fill="#eff7ff" font-weight="400" >Medical AI   /   Anomaly detection   /   3D vision</text>
 <text x="522" y="432" font-size="15" fill="#c6d8ef" font-weight="700" >Research Publications</text>
