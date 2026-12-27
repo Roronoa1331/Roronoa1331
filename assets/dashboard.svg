@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" role="img" aria-labelledby="title desc">
 <title id="title">Riad · AI Research</title>
-<desc id="desc">63 public repositories, 27 stars. 278 contributions from 2025-12-28 to 2026-12-27. 1 linked publication(s). Medical AI, anomaly detection and 3D vision.</desc>
+<desc id="desc">63 public repositories, 27 stars. 279 contributions from 2025-12-28 to 2026-12-27. 1 linked publication(s). Medical AI, anomaly detection and 3D vision.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="0.6"><stop stop-color="#0a1c38"/><stop offset="1" stop-color="#040912"/></linearGradient>
 <linearGradient id="wave"><stop stop-color="#136aff" stop-opacity="0"/><stop offset=".44" stop-color="#157fff"/><stop offset=".72" stop-color="#56d7ff"/><stop offset="1" stop-color="#005aff" stop-opacity=".1"/></linearGradient>
@@ -41,7 +41,7 @@
 <text x="354" y="201" font-size="40" fill="#f4f9ff" font-weight="700" >27</text>
 <path transform="translate(652 133)" d="M1 13H6L10 3L14 21L18 11H23" fill="none" stroke="#349cff" stroke-linejoin="round" stroke-width="2"/>
 <text x="686" y="151" font-size="18" fill="#aec5e4" font-weight="400" >Annual Contributions</text>
-<text x="652" y="201" font-size="40" fill="#f4f9ff" font-weight="700" >278</text>
+<text x="652" y="201" font-size="40" fill="#f4f9ff" font-weight="700" >279</text>
 <text x="34" y="253" font-size="19" fill="#f4f9ff" font-weight="700" >Contribution Heatmap</text>
 <text x="926" y="253" font-size="15" fill="#aec5e4" font-weight="400" text-anchor="end">28 Dec 2025   –   27 Dec 2026</text>
 <text x="34" y="300" font-size="14" fill="#aec5e4" font-weight="400" >Mon</text>
@@ -411,7 +411,7 @@
 <rect x="897" y="336" width="13" height="13" rx="3" fill="#114490"><title>2026-12-24 · 3</title></rect>
 <rect x="897" y="352" width="13" height="13" rx="3" fill="#114490"><title>2026-12-25 · 8</title></rect>
 <rect x="897" y="368" width="13" height="13" rx="3" fill="#14253e"><title>2026-12-26 · 0</title></rect>
-<rect x="913" y="272" width="13" height="13" rx="3" fill="#114490"><title>2026-12-27 · 11</title></rect>
+<rect x="913" y="272" width="13" height="13" rx="3" fill="#114490"><title>2026-12-27 · 12</title></rect>
 <text x="34" y="432" font-size="17" fill="#60bdff" font-weight="700" >Current Research Focus</text>
 <text x="34" y="464" font-size="18" fill="#eff7ff" font-weight="400" >Medical AI   /   Anomaly detection   /   3D vision</text>
 <text x="522" y="432" font-size="15" fill="#c6d8ef" font-weight="700" >Research Publications</text>
